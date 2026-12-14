@@ -44,7 +44,7 @@ The objective is to identify sales trends, understand customer purchasing behavi
 - Business report summarising the findings.
 
 ## Repository Contents
-`EXCEL-ASSIGNMENT.xlsx` – Complete Excel workbook containing the dataset, analysis, visualizations, dashboard and business report.
+Complete Excel workbook containing the dataset, analysis, visualizations, dashboard and business report.
 
 ## Conclusion
 This project demonstrates the application of Microsoft Excel for exploratory data analysis, business intelligence and data-driven decision-making in a retail business context.
